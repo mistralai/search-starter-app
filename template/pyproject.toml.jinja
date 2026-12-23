@@ -12,10 +12,14 @@ dependencies = [
 
     {# always pin to the exact search toolkit version supported. #}
     "mistralai-search-toolkit[text-splitter-langchain,vespa]==0.2.0",
+    # Released with the toolkit, but it does not constrain the toolkit version itself.
+    "mistralai-search-toolkit-plugins-vespa==0.2.0",
 {%- else %}
 
     {# always pin to the exact search toolkit version supported. #}
     "mistralai-search-toolkit[text-splitter-langchain,postgres]==0.2.0",
+    # Released with the toolkit, but it does not constrain the toolkit version itself.
+    "mistralai-search-toolkit-plugins-postgres==0.2.0",
 
     "alembic>=1.16",
     "psycopg[binary]>=3.2",
